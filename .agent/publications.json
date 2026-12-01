@@ -1,8 +1,17 @@
 {
-    "last_checked": "2026-11-01",
-    "total_count": 43,
+    "last_checked": "2026-12-01",
+    "total_count": 44,
     "author_search": "Rozencwajg+S",
     "publications": [
+        {
+            "pmid": "42968674",
+            "year": 2026,
+            "title": "Extubation timing or anaesthetic bundle?: Methodological reflections on the CARDU-FAST trial.",
+            "authors": "Augustin E, Rozencwajg S",
+            "author_position": "last",
+            "journal": "European journal of anaesthesiology",
+            "doi": "10.1097/EJA.0000000000002475"
+        },
         {
             "pmid": "42887688",
             "year": 2026,
